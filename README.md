@@ -1,206 +1,212 @@
-# 👋 Hi there, I'm Uwem Umoren (WeMoren)
+# 👋 Hi, I'm Uwem Umoren (WeMoren)
 
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=24\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=1000\&lines=Frontend+Web+Developer;Full-Stack+Developer+in+Progress;Building+Real-World+Web+Applications;Building+WWS-EduSuite)](https://git.io/typing-svg)
 
+💻 **Frontend Web Developer** | 🚀 **Full-Stack Developer in Progress** | 🌱 **Always Learning**
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?color=%2336BCF7&size=24&center=true&vCenter=true&width=1000&lines=Frontend+Web+Developer;Aspiring+Full-Stack+Developer;Always+Learning+%26+Improving)](https://git.io/typing-svg)
+I’m a frontend developer focused on building clean, responsive, and user-friendly web applications.
 
-💻 **Frontend Web Developer** | 📈 **Aspiring Full-Stack Developer** | 🌱 Always Learning
+I started my development journey with **HTML, CSS, and JavaScript** and have grown into building applications with **React, Next.js, APIs, Node.js, Express, and PostgreSQL**.
 
-🚀 About Me: 
-
-I’m a passionate web developer focused on building clean, responsive, and user‑friendly applications. With a strong foundation in HTML, CSS, and JavaScript, I’m expanding into full‑stack development to deliver end‑to‑end solutions. My goal is to create impactful digital experiences that solve real problems.
----
-
-## 🚀 My Focus
-- ✅ **[freeCodeCamp Responsive Web Design](https://www.freecodecamp.org/certification/WeMoren/responsive-web-design)** *(completed & certified)*
-- 🏁 **freeCodeCamp JavaScript Algorithms and Data Structures** *(course completed — certification pending)*
-- 🏁 **freeCodeCamp Front-End Development Libraries** *(course completed — certification pending)*
-- 📚 **Data Visualization** — *Completed*
-- 🔗 **JSON, API Integration & AJAX** -*Completed*
-- 📅 **freeCodeCamp Relational Database** — **
-- 🌱 **Backend Development** — *coming soon*
+I’m currently expanding deeper into backend development, databases, authentication, APIs, and full-stack architecture, with the goal of becoming a well-rounded developer capable of building practical products from frontend to backend.
 
 ---
 
-## 🛠️ Tech Stack
-- **Languages:** HTML, CSS, JavaScript(ES6+)
-- **Libraries & Frameworks:** Next.js, React, TailWindcss, Bootstrap, D3.js
-- **Tools:** Git, GitHub, VS Code, Chrome DevTools
-- **Currently Exploring:** *Relational Database*
+# 🚀 Featured Project
+
+## 🏫 WWS-EduSuite
+
+**WWS-EduSuite** is a school management SaaS platform I’m building from the ground up to help schools manage their academic, administrative, financial, and operational workflows from one system.
+
+The project is also my main full-stack development journey, giving me hands-on experience working across the **frontend, backend, database, authentication, authorization, and SaaS architecture**.
+
+### 🧩 What I'm Building
+
+* 🏫 Multi-school / tenant architecture
+* 👥 Student and staff management
+* 📚 Academic sessions, levels, classes, sections, and terms
+* 📝 Student enrollment and academic records
+* 📊 Results and report-card infrastructure
+* 💰 School finance and payment management
+* 🧾 Receipts and financial records
+* 🔐 Authentication and role-based authorization
+* 👨‍🏫 Teacher management
+* 💳 Subscription and billing infrastructure
+* 💵 Paystack payment integration
+* 🔒 School-scoped data isolation
+* 🌐 RESTful backend APIs
+
+### 🏗️ Architecture & Technologies
+
+**Frontend**
+
+* React
+* Vite
+* React Router
+* JavaScript
+* CSS
+
+**Backend**
+
+* Node.js
+* Express
+* REST APIs
+* JWT authentication
+* HTTP-only cookies
+* Role-based authorization
+
+**Database**
+
+* PostgreSQL
+* Relational database design
+* Database migrations
+* School-scoped data relationships
+
+**Payments & SaaS**
+
+* Paystack
+* Subscription management
+* Trial and billing lifecycle
+
+**Development**
+
+* Git
+* GitHub
+* VS Code
+* Postman
+* Chrome DevTools
+
+> 🚧 WWS-EduSuite is an ongoing project and continues to evolve as I deepen my full-stack development skills.
+
+🔗 **Repository:** [WWS-EduSuite](https://github.com/WeMoren/WWS-EduSuite)
 
 ---
 
-## 🌟 Featured Projects
+# 🛠️ Tech Stack
 
-### [🌤 WeatherApp](https://github.com/WeMoren/weatherapp)
-**Problem:** People need quick, reliable weather updates to plan their day.
+### 💻 Languages
 
-**Solution:** Built a web app that fetches and displays real‑time weather data using APIs.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql\&logoColor=white)
 
-**Tech Used:** HTML, CSS, JavaScript, API integration.
+### ⚛️ Frontend
 
-**Impact:** Provides instant, location‑based forecasts with a clean, responsive interface.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge\&logo=next.js\&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=for-the-badge\&logo=d3.js\&logoColor=white)
 
-### [📊 StatCalculator](https://github.com/WeMoren/statcalculator)
-**Problem:** Statistical computations can be tedious without specialized tools.
+### ⚙️ Backend & Database
 
-**Solution:** Designed a calculator that performs statistical operations (mean, median, variance, etc.).
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=node.js\&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)
 
-**Tech Used:** HTML, CSS, JavaScript.
+### 🔧 Tools & Platforms
 
-**Impact:** Simplifies data analysis for students and professionals, saving time and reducing errors.
-
-
-### [🎬 Movie Library](https://github.com/WeMoren/movielibrary)
-**Problem:** Managing and discovering movies can be overwhelming without a structured system.
-
-**Solution:** Developed a web app to browse, search, and organize favorite movies.
-
-**Tech Used:** React, modern web technologies.
-
-**Impact:** Offers an intuitive interface to explore movie details, ratings, and collections.
-![Movie Library Screenshot](https://www.movie-library-pw5z.vercel.app)
-
-Say no more, buddy 😎🔥
-Here’s your **emoji-powered, clean, ready-to-copy README** — professional but with that sweet visual flair.
-Just copy and paste. 💙
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visual-studio-code\&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge\&logo=vercel\&logoColor=white)
 
 ---
 
-# ⏱️ **Countdown Timer**
+# 🧭 Currently Building & Learning
 
-**🔗 Live Demo:** [https://countdown-timer-eosin-seven.vercel.app](https://countdown-timer-eosin-seven.vercel.app)
+🚀 **Building:** WWS-EduSuite — a full-stack school management SaaS
 
-A modern, full-screen countdown timer designed for church services, events, study sessions, and productivity. Built with **React**, featuring keyboard shortcuts and a clean, distraction-free UI.
+🗄️ **Deepening:** PostgreSQL and relational database design
 
----
+⚙️ **Expanding:** Node.js, Express, REST APIs, authentication, and backend architecture
 
-## 🧩 **Problem**
-
-Tracking time for events, deadlines, or activities is hard without a clear and reliable tool.
+🧩 **Goal:** Become a strong full-stack developer capable of building and maintaining real-world applications from frontend to backend.
 
 ---
 
-## 💡 **Solution**
+# 🌟 Other Projects
 
-A simple, customizable countdown timer that lets users set time, start, pause, and reset using on-screen controls or keyboard shortcuts. Runs full-screen and clearly displays **“TIME UP”** when the countdown finishes.
+## 🎬 Movie Library
 
----
+A React-based movie application for browsing, searching, and exploring movie information through an intuitive interface.
 
-## 🚀 **Impact**
+**Tech:** React, JavaScript, APIs, CSS
 
-Helps users manage time effectively across devices.
-Includes fast and convenient keyboard shortcuts:
-
-* **S** or **Enter** → Start
-* **P** → Pause
-* **R** → Reset
-* **SPACEBAR** → Freez & unfreez
-* **ARROW UP** → Increases time by 1 minute
-* **ARROW DOWN** → Decreases time by 1 minute
-* **F11** → Displays timer on fullscreen / exits fullscreen
+🔗 [Repository](https://github.com/WeMoren/movielibrary)
 
 ---
 
-## ⭐ **Features**
+## ⏱️ Countdown Timer
 
-- ⌨️ **Keyboard shortcuts support** for fast interaction
-- 🧠 **Built-in Help Modal** explaining all controls
-- 🚫 **Help modal never interrupts active countdown**
-- 🎯 **Smooth slide-in / slide-out animations**
-- 🔄 **Start, pause, resume, and reset controls**
-- 🕒 **Minute & second input support**
-- 🎨 **Custom favicon & clean UI**
-- ⚡ Built with **Vite** for fast performance
-* ⏳ Set custom minutes and seconds
-* 🟥 Big **TIME UP** display on completion
-* 🕒 Live date & time at the bottom
-* 🎨 Smooth gradient full-screen UI
-* 📱 Fully responsive
-* 👀 Controls auto-hide after start
-* ©️ Footer with year and author credit
-* 💡 The help modal is disabled while the timer is running to avoid distractions.
+A responsive React countdown timer designed for events, services, study sessions, and productivity.
 
+Features include keyboard shortcuts, pause/resume controls, fullscreen support, custom time settings, live date/time, and a dedicated help interface.
 
-## 🧩 UX Decisions (Why this app is user-friendly)
+**Tech:** React, Vite, JavaScript, CSS
 
-- **Help shows on first load** so users understand the app immediately  
-- **Keyboard-first design** for power users  
-- **Modal animations** give clear visual feedback  
-- **Modal auto-hides when timer starts** to keep focus  
-- **Click outside or Esc to close** — intuitive behavior  
-
-These decisions were made intentionally to improve clarity, flow, and accessibility.
----
-
-## 🛠️ **Tech Used**
-
-* **React (JavaScript)**
-* **CSS**
-* **Vite**
-* **Vercel** (deployment, analytics & observability)
+🔗 [Repository](https://github.com/WeMoren/countdown-timer)
+🔗 [Live Demo](https://countdown-timer-eosin-seven.vercel.app)
 
 ---
 
-## 🧭 **How to Use**
+## 🌤️ Weather App
 
-1. Set your desired **minutes** and **seconds**.
-2. Start the countdown via button or shortcuts:
+A responsive weather application that retrieves and displays weather information through an API.
 
-   * `S` / `Enter` → Start
-   * `P` → Pause
-   * `R` → Reset
-3. Timer expands to full-screen mode.
-4. When time reaches zero, **TIME UP** appears in red.
+**Tech:** HTML, CSS, JavaScript, API integration
+
+🔗 [Repository](https://github.com/WeMoren/weatherapp)
 
 ---
 
-## 🖥️ **Installation**
+# 📊 GitHub Stats
 
-```bash
-git clone https://github.com/WeMoren/countdown-timer.git
-cd countdown-timer
-npm install
-npm run dev
-```
+![WeMoren's GitHub Stats](https://github-readme-stats.vercel.app/api?username=WeMoren\&show_icons=true\&theme=tokyonight)
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WeMoren\&layout=compact\&theme=tokyonight)
 
-## 📝 **License**
-
-© 2025 Countdown — All Rights Reserved. **WeMoren**
+![GitHub Streak](https://streak-stats.demolab.com?user=WeMoren\&theme=tokyonight)
 
 ---
 
+# 🎓 Learning & Certifications
 
-### [🔁 Palindrome Checker](https://github.com/WeMoren/palindrome-checker)
-A tool to check whether a given string is a palindrome.  
-**Tech:** HTML, CSS, JavaScript
+* ✅ **freeCodeCamp Responsive Web Design** — Certified
+* ✅ **freeCodeCamp JavaScript Algorithms and Data Structures** — Completed
+* ✅ **freeCodeCamp Front End Development Libraries** — Completed
+* ✅ **freeCodeCamp Data Visualization** — Completed
+* ✅ **freeCodeCamp JSON, APIs & AJAX** — Completed
+* 📚 **freeCodeCamp Relational Database** — Currently learning
 
----
-
-## 📊 GitHub Stats
-![WeMoren's GitHub stats](https://github-readme-stats.vercel.app/api?username=WeMoren&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=WeMoren&layout=compact&theme=tokyonight)  
-![GitHub Streak](https://streak-stats.demolab.com?user=WeMoren&theme=tokyonight)
-
----
-
-##📈 What I Bring
-Strong problem‑solving skills and attention to detail
-
-Experience collaborating on projects and using Git/GitHub for version control
-
-Ability to quickly learn and adapt to new technologies
-
-Passion for building scalable, user‑focused applications
-
-## 📫 Let’s Connect
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/WeMoren)  
-📧 **Email:** [wemoren@gmail.com](mailto:wemoren@gmail.com)  
-📱 **Phone/WhatsApp:** [+234 902 286 5280](tel:+2349022865280)  
-💬 **WhatsApp Direct Chat:** [Click Here to Chat](https://wa.me/2349022865280)
+My learning journey is focused on continuously strengthening my frontend fundamentals while expanding into databases, backend development, APIs, and full-stack engineering.
 
 ---
 
-⭐ *"Every line of code I write brings me closer to building something impactful."*
+# 💡 What I Bring
+
+* 🧠 Strong problem-solving and debugging mindset
+* 🎨 Attention to responsive, user-friendly interfaces
+* ⚛️ Practical experience building React applications
+* 🔌 Experience working with APIs and external services
+* 🗄️ Growing experience with PostgreSQL and relational databases
+* 🔐 Hands-on experience with authentication and authorization
+* 🔧 Git and GitHub workflow experience
+* 🚀 A strong willingness to learn and improve
+* 🛠️ A focus on building practical applications that solve real problems
+
+---
+
+# 📫 Let's Connect
+
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/WeMoren)
+
+📧 **Email:** [wemoren@gmail.com](mailto:wemoren@gmail.com)
+
+📱 **Phone / WhatsApp:** [+234 902 286 5280](tel:+2349022865280)
+
+💬 **WhatsApp:** [Direct Chat](https://wa.me/2349022865280)
+
+---
+
+⭐ *Every line of code I write brings me closer to building something impactful.*

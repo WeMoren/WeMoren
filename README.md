@@ -188,7 +188,7 @@ I'm always open to connecting with developers, collaborating on interesting proj
 
 📧 **Email:** wemoren@gmail.com
 
-📱 **Phone / WhatsApp:** [+234 707 582 280](tel:+234707582280)
+📱 **Phone** [+234 707 582 280](tel:+2347075822810)
 
 💬 **WhatsApp:** [Direct Chat](https://wa.me/2349022865280)
 
